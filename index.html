@@ -58,7 +58,74 @@
             <h3>Our Mission</h3>
             <p>Our mission is to serve fresh and affordable bread while giving customers friendly service and a convenient way to order.</p>
         </section>
+
+        <section class="section features">
+            <h2>Why Choose GreenBite?</h2>
+            <ul>
+                <li>Freshly baked products</li>
+                <li>Affordable everyday bread</li>
+                <li>Made with malunggay leaves</li>
+                <li>Easy ordering for individuals and groups</li>
+            </ul>
+        </section>
+
+        <section id="order" class="section">
+            <h2>Order Online</h2>
+            <p class="intro">Fill out the form with your order details. We will confirm availability and the total price with you.</p>
+            <form action="mailto:YOUR-EMAIL@example.com" method="post" enctype="text/plain">
+                <label for="customer-name">Your Name</label>
+                <input type="text" id="customer-name" name="Name" required>
+
+                <label for="customer-phone">Contact Number</label>
+                <input type="tel" id="customer-phone" name="Contact Number" required>
+
+                <label for="product-choice">Product</label>
+                <select id="product-choice" name="Product">
+                    <option>Malunggay Pandesal</option>
+                    <option>Freshly Baked Bread</option>
+                </select>
+
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" name="Quantity" min="1" required>
+
+                <label for="order-type">Pickup or Delivery</label>
+                <select id="order-type" name="Pickup or Delivery">
+                    <option>Pickup</option>
+                    <option>Delivery</option>
+                </select>
+
+                <label for="order-notes">Additional Details</label>
+                <textarea id="order-notes" name="Additional Details" rows="4"></textarea>
+
+                <button type="submit" class="button">Send Order Request</button>
+            </form>
+            <p class="note">Before using the form, replace YOUR-EMAIL@example.com in the HTML with the bakery's email address. Email ordering depends on the customer's email app.</p>
+        </section>
+
+        <section id="bulkOrder" class="section about">
+            <h2>Bulk Orders</h2>
+            <p>Planning a meeting, school activity, family gathering, or special event? GreenBite can receive bulk order inquiries.</p>
+            <p>Please include the product, quantity, preferred date, and your contact details when sending an inquiry.</p>
+            <a class="button" href="#contact">Make an Inquiry</a>
+        </section>
+
+        <section id="promotions" class="section">
+            <h2>Promotions and Announcements</h2>
+            <p>Check this section for our latest product updates, special offers, and announcements.</p>
+            <p class="note">Promotions will be posted here when available.</p>
+        </section>
+
+        <section id="contact" class="section contact">
+            <h2>Contact Us</h2>
+            <p>Have a question about our products or want to place a bulk order? Send us an inquiry using the order form above.</p>
+            <p><strong>Business:</strong> GreenBite Malunggay Pandesal</p>
+            <p><strong>Location:</strong> Philippines</p>
+            <p class="note">Add the bakery's actual address, phone number, and social media details here when available.</p>
+        </section>
     </main>
+
+    <footer>
+        <p>&copy; 2026 GreenBite Malunggay Pandesal. All rights reserved.</p>
+    </footer>
 </body>
-    
 </html>
