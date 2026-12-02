@@ -1,5 +1,5 @@
 * {
-    margin: 0px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -7,68 +7,64 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #FFF8E7;
-    color: black;
-}
-.image {
-    align-items: center;
-    display: flex;
-
-}
-h1 {
-    color: #C58B45; text-align: center;
+    background-color: #FFF8E7;
+    color: #3E3025;
+    line-height: 1.6;
 }
 
-h2 {
-    color: #C58B45;
-    border-bottom: 2px solid teal;
-    padding-bottom: 4px;
-}
-
-h3 {
+.header-top {
+    background-color: #4F772D;
     color: #FFF8E7;
+    text-align: center;
+    padding: 25px 15px;
 }
 
-head p{
-        text-align: center; font-style: italic;
+.header-top h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
 }
 
-.pan {
-    min-height: 450px;
-    padding: 100px 8%;
+nav {
+    background-color: #3E3025;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #FFF8E7;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav a:hover {
+    color: #C58B45;
+}
+
+.hero {
     display: flex;
     align-items: center;
-    background-size: cover;
-    background-position: center;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 45px 8%;
+    background-color: #F3E6C8;
 }
 
-footer p {
-    text-align: center; margin-top: 30px; border-top: 1px solid #cccccc; padding-top: 10px;
+.hero-text {
+    max-width: 500px;
 }
 
-.card {
-    background-color: #f4f6f8;
-    border: 1px solid #cccccc;
-    padding: 16px;
-    margin-bottom: 12px;
+.hero h2, .section h2 {
+    color: #4F772D;
+    margin-bottom: 15px;
 }
 
-.featured {
-    border: 3px solid darkorange;
+.hero p {
+    margin-bottom: 22px;
 }
 
-.note {
-    color: gray;
-    font-size: 14px;
-}
-
-#top {
-    background-color: darkblue;
-    color: white;
-    padding: 24px;
-    text-align: center;
-}
-
-h1, h2, h3 {
-    font-family: Georgia, serif;
+.hero img {
+    width: 40%;
+    max-width: 420px;
+    border-radius: 8px;
 }
